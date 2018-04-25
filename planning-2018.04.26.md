@@ -8,5 +8,6 @@
         * [What’s your ML Test Score? A rubric for ML production systems](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45742.pdf) *NIPS 2016*
 
 * How do we handle partitioning into training and test datasets? (just use separate data nodes?)
+* Why do we have to define a caching directory for each and every transformer? Is there a better way to do it (Per project? Context handler? Sth else?)
 
 ### what next a.k.a. tasks for next week
