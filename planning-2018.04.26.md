@@ -7,4 +7,6 @@
         * [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf) *NIPS 2015*
         * [What’s your ML Test Score? A rubric for ML production systems](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45742.pdf) *NIPS 2016*
 
+* How do we handle partitioning into training and test datasets? (just use separate data nodes?)
+
 ### what next a.k.a. tasks for next week
