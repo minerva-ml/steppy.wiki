@@ -1,9 +1,14 @@
-### agenda
-* final acceptance of tutorial notebooks
-* specify scope for steps 0.1
-    * docstrings (all in `steps` dir)
-    * pip package
-    * ...
+## agenda
+
+### notebooks
+* https://github.com/minerva-ml/steps/issues/17
+* https://github.com/minerva-ml/steps/issues/29
+
+### scope for steps 0.1 (Jun 1st)
+* API design
+* docstrings (all in `steps` dir) and readthedocs page
+* pip package
+
 * write down requirements and desired logic of `Step` behavior and its interface:
     * What is pipeline? *(definition)*
     * How do we handle partitioning into training and test datasets? (just use separate data nodes?)
