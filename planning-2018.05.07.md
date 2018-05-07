@@ -1,7 +1,7 @@
 ### agenda
 * final acceptance of tutorial notebooks
 * specify scope for steps 0.1
-    * docstrings
+    * docstrings (all in `steps` dir)
     * pip package
     * ...
 * write down requirements and desired logic of `Step` behavior and its interface:
