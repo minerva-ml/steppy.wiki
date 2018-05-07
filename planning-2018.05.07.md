@@ -6,6 +6,7 @@
 * API design
 * docstrings (all in `steps` dir) and readthedocs page
 * pip package
+* assertions
 
 ## in writing
 * Steps Use Cases
