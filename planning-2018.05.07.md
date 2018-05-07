@@ -27,5 +27,13 @@ data = {'input':
 * new repo name:
     * `steps`, `ml-steps`, `vulcan`
 
+
+### Development
+* https://github.com/minerva-ml/steps/issues/1
+* https://github.com/minerva-ml/steps/issues/16
+* 
+
+
+
 ### discussion
 * 
