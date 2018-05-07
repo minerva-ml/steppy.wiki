@@ -36,7 +36,8 @@ data = {'input':
 * https://github.com/minerva-ml/steps/issues/30
 * https://github.com/minerva-ml/steps/issues/31
 
-
+### Bugs
+* https://github.com/minerva-ml/steps/labels/bug
 
 ### discussion
 * 
