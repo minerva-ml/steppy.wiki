@@ -9,11 +9,16 @@
 * docstrings (all in `steps` dir) and readthedocs page
 * pip package
 
-* write down requirements and desired logic of `Step` behavior and its interface:
-    * What is pipeline? *(definition)*
-    * How do we handle partitioning into training and test datasets? (just use separate data nodes?)
-    * Why do we have to define a caching directory for each and every transformer? Is there a better way to do it (Per project? Context handler? Something else?)
-    * Input has complicated notation.
+
+### project documentation
+* write down requirements = Steps Use Cases
+* write down desired logic of `Step` behavior and its interface:
+* What is pipeline? *(definition)*
+
+### Questions
+* How do we handle partitioning into training and test datasets? (just use separate data nodes?)
+* Why do we have to define a caching directory for each and every transformer? Is there a better way to do it (Per project? Context handler? Something else?)
+* Input has complicated notation.
 
 ```
 data = {'input':
