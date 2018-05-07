@@ -43,3 +43,24 @@ data = {'input':
 
 ## Bugs
 * https://github.com/minerva-ml/steps/labels/bug
+
+
+# Notes
+Installation
+    remove graphviz from the projects -> use plotly (refactor)
+    steps-core only few dependencies
+
+API-design
+    nested dicts in input -> simplify interface -> DataStep should merge input_step and input_data into one API piece.
+
+
+Write down difference and relation between Step and transformer (part of Step)
+You add input that is never used -> you see it on the graph.
+
+
+cache_transformer -> persisted_transformer
+
+Do Not transform twice!!!
+
+Question:
+    add single step as input to ensembling.
