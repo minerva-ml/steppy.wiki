@@ -1,6 +1,6 @@
 ## agenda
 * library name
-    * `ml-steps`, `lejek`, `gradibus`, `kroki`
+    * `ml-steps`, `lejek`, `gradibus`, `kroki`, `gradus-by-gradus`
     * pip package and readthedocs
 * notebooks
     * [tutorial: notebook 4 (advanced concepts: caching/saving)](https://github.com/minerva-ml/steps/issues/17)
