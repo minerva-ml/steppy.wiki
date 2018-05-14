@@ -6,3 +6,4 @@
     * [What’s your ML Test Score? A rubric for ML production systems](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45742.pdf) *NIPS 2016*
 * Steps Use Cases
 * desired logic of `Step` behavior and its interface
+* Write down the difference and relation between Step and transformer (part of Step)
