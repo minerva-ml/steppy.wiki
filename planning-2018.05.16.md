@@ -1,7 +1,4 @@
 ## agenda
-* library name
-    * `gradibus`
-    * pip package and readthedocs
 * notebooks
     * [tutorial: notebook 4 (advanced concepts: caching/saving)](https://github.com/minerva-ml/steps/issues/17)
     * [tutorial: notebook 5 (Keras)](https://github.com/minerva-ml/steps/issues/29)
