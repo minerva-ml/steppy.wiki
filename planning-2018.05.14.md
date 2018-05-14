@@ -1,6 +1,6 @@
 ## agenda
 * library name
-    * `steps`, `ml-steps`, `vulcan`
+    * `steps`, `ml-steps`, `vulcan`, `gradibus`
     * pip package and readthedocs
 * notebooks
     * [tutorial: notebook 4 (advanced concepts: caching/saving)](https://github.com/minerva-ml/steps/issues/17)
