@@ -1,6 +1,6 @@
 ## notebooks
-* https://github.com/minerva-ml/steps/issues/17
-* https://github.com/minerva-ml/steps/issues/29
+* [tutorial: notebook 4 (advanced concepts: caching/saving)](https://github.com/minerva-ml/steps/issues/17)
+* [tutorial: notebook 5 (Keras)](https://github.com/minerva-ml/steps/issues/29)
 
 ## scope for steps 0.1 (Jun 1st)
 * API design
