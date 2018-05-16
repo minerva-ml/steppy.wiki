@@ -1,17 +1,17 @@
 ## info
-   * notebooks to be merged without any serious changes
-   * name is _gradus_
+* notebooks to be merged without any serious changes
+* name is _gradus_
 ## status
 * [implement make_transformer()](https://github.com/minerva-ml/steps/issues/16)
 * [Unintuitive adapter syntax](https://github.com/minerva-ml/steps/issues/28)
+    * the same notation for input data and adapters?
 ## MR results for:
-    * [API for ensembling](https://github.com/minerva-ml/steps/issues/37) (MR)
+* [API for ensembling](https://github.com/minerva-ml/steps/issues/37) (MR)
 ## discussion
-    * define single caching directory for all transformers (Per project? Context handler? Something else?) -> do not do it per transformer
-    * cache/save output
-    * delete cache at the end of pipeline computations
-    * separate output dirs for train validation test and user-defined splits
-
+* define single caching directory for all transformers (Per project? Context handler? Something else?) -> do not do it per transformer
+* cache/save output
+* delete cache at the end of pipeline computations
+* separate output dirs for train validation test and user-defined splits
 * Input has complicated notation: nested dicts in input -> simplify interface -> DataStep should merge input_step and input_data into one API piece.
 
 ```
