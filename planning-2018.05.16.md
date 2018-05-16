@@ -1,6 +1,6 @@
 ## info
    * notebooks to be merged without any serious changes
-   * name is `gradus`
+   * name is _gradus_
 ## status
     * [implement make_transformer()](https://github.com/minerva-ml/steps/issues/16)
     * [Unintuitive adapter syntax](https://github.com/minerva-ml/steps/issues/28)
