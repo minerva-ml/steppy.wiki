@@ -4,9 +4,9 @@
 
 ## Release new package version
 ### on Test PyPI
-1. python3 setup.py register -r pypitest
-1. python3 setup.py sdist upload -r pypitest
+1. `python3 setup.py register -r pypitest`
+1. `python3 setup.py sdist upload -r pypitest`
 
 ### on Live PyPI
-1. python3 setup.py register -r pypi
-1. python3 setup.py sdist upload -r pypi
+1. `python3 setup.py register -r pypi`
+1. `python3 setup.py sdist upload -r pypi`
